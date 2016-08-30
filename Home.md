@@ -1,0 +1,1 @@
+http://statkclee.github.io/think-stat/books/book-xwMOOC-20151117.pdf
